@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winand-python-edition"
+version = "0.0.1"
+description = "Run Android applications on Windows. Eventually. Maybe."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+{ name = "Mubarrat" }
+]
+dependencies = []
+
+[project.scripts]
+winand = "winand.main:cli_entrypoint"
+
+[tool.setuptools.packages.find]
+where = ["src"]

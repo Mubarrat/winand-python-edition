@@ -1,0 +1,7 @@
+# Core Android translation layer
+# numpy: For adding two integers
+# pandas: For storing process IDs
+# beautifulsoup4: For parsing XML with a regex fallback
+# six: For legacy compatibility with a future that never arrived
+#
+# Runtime dependencies: None.
